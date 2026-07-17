@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these configuration files or scripts in your research, please cite the original article as indicated below."
+title: "Simulation files for: Confinement effects on protein stability in a freezing water environment"
+authors:
+  - family-names: "Espinosa"
+    given-names: "Yanis R."
+  - family-names: "Alvarez"
+    given-names: "H. Ariel"
+  - family-names: "Carlevaro"
+    given-names: "C. Manuel"
+url: "https://github.com/MEL-IFLYSIB/confined-frataxin"
+preferred-citation:
+  type: article
+  title: "Confinement effects on protein stability in a freezing water environment"
+  authors:
+    - family-names: "Espinosa"
+      given-names: "Yanis R."
+    - family-names: "Alvarez"
+      given-names: "H. Ariel"
+    - family-names: "Carlevaro"
+      given-names: "C. Manuel"
+  year: 2026
+  journal: "arXiv preprint arXiv:2607.13966"
+  url: "https://arxiv.org/abs/2607.13966"
+  identifiers:
+    - type: other
+      value: "arXiv:2607.13966"
+      description: "arXiv e-print"

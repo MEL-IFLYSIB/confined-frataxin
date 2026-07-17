@@ -1,0 +1,45 @@
+define                  = -DPOSRES_WATER -DFLEXIBLE -DPOSRES_2
+integrator              = md
+dt                      = 0.001
+nsteps                  = 1000000
+nstxtcout               = 5000
+nstvout                 = 5000
+nstfout                 = 5000
+nstcalcenergy           = 100
+nstenergy               = 1000
+nstlog                  = 1000
+;
+cutoff-scheme           = Verlet
+nstlist                 = 20
+rlist                   = 1.0
+vdwtype                 = Cut-off
+vdw-modifier            = Potential-shift-Verlet
+rvdw_switch             = 0
+rvdw                    = 1.0
+coulombtype             = PME
+rcoulomb                = 1.0
+;
+tcoupl                  = V-rescale
+tc_grps                 = Protein Non-protein
+tau_t                   = 0.1 0.1
+ref_t                   = 268 268
+;
+pcoupl                  = berendsen
+pcoupltype              = semiisotropic
+tau_p                   = 0.5
+compressibility         = 4.5e-5 4.5e-7
+ref_p                   = 1.0 1.0
+refcoord_scaling        = com
+;
+continuation            = yes
+constraints             = h-bonds
+constraint_algorithm    = LINCS
+lincs-warnangle         = 30 
+;
+nstcomm                 = 100
+comm_mode               = linear
+comm_grps               = System
+;
+gen-vel                 = no
+gen-temp                = 268
+gen-seed                = -1

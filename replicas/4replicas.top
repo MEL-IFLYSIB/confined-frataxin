@@ -1,0 +1,27 @@
+; Include forcefield parameters
+#include "./amber03w.ff/forcefield.itp"
+
+; Include frataxin topology
+#include "./toppar/frataxin.itp"
+
+; Include water topology
+#include "./amber03w.ff/tip4p2005.itp"
+
+; Include water_2 topology
+#include "./toppar/sol_2_amber03.itp"
+
+; Include topology for ions
+#include "./amber03w.ff/ions.itp"
+
+[ system ]
+; Name
+Protein in water
+
+[ molecules ]
+; Compound        #mols
+SOL             17130
+NA                 15
+Protein             1
+HOH              1692 
+
+
