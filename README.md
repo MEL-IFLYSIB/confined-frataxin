@@ -429,8 +429,8 @@ For questions or issues, please open an issue on this repository or contact the 
 ## Authors
 
 - Y. Ricardo Espinosa
+- H. Ariel Alvarez
 - C. Manuel Carlevaro ([@manuxch](https://github.com/manuxch))
-- C. Gastón Ferrara
 
 ## License
 
