@@ -1,5 +1,7 @@
 # confined-frataxin
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21690151.svg)](https://doi.org/10.5281/zenodo.21690151)
+
 Molecular dynamics input files for **"Confinement effects on protein stability in a freezing water environment"** (Espinosa, Alvarez & Carlevaro, 2026).
 
 This repository contains the GROMACS input files needed to reproduce the simulations of yeast frataxin (Yfh1) in TIP4P/2005 water used in the preprint. The simulations combine ice-seeded replicas with liquid-water controls to characterize how protein conformational dynamics and protein–water interactions are reshaped as the surrounding solvent crystallizes into ice Ih.
